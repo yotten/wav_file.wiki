@@ -1,6 +1,6 @@
 # Linux
 
-カーネルの実態
+カーネルの実態  
 $ ls -l /boot
 vmlinuz-3.16.0-24-generic
 
