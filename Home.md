@@ -15,7 +15,7 @@ $ uname -r
 /lib/modules/カーネルのバージョン  
 </pre>
 
-現在組み込まれているモジュールの一覧
+### 現在組み込まれているモジュールの一覧
 <pre>
 $ lsmod
 Module                  Size  Used by
