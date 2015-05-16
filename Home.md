@@ -2,13 +2,13 @@
 
 ### カーネルの実態
 <pre>
->$ ls -l /boot  
->vmlinuz-3.16.0-24-generic
+$ ls -l /boot  
+vmlinuz-3.16.0-24-generic
 </pre>
 ### カーネルのバージョンの確認
 <pre>
 $ uname -r
->3.16.0-24-generic
+3.16.0-24-generic
 </pre>
 ### モジュールのファイルの場所
 <pre>
